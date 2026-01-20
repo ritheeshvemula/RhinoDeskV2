@@ -1,0 +1,130 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A modern office space with ergonomic chairs and desks.",
+      "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzY2MDU2MTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "hero-2",
+      "description": "A collaborative workspace with various seating options.",
+      "imageUrl": "https://images.unsplash.com/photo-1713947506934-c0b6519e069d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2xsYWJvcmF0aXZlJTIwd29ya3NwYWNlfGVufDB8fHx8MTc2NjA2Mjg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "collaborative workspace"
+    },
+    {
+      "id": "hero-3",
+      "description": "Close-up of a sleek, modern office desk setup.",
+      "imageUrl": "https://images.unsplash.com/photo-1621743018966-29194999d736?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZXNrJTIwc2V0dXB8ZW58MHx8fHwxNzY1OTk2NjMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk setup"
+    },
+    {
+      "id": "category-chairs",
+      "description": "A stylish and comfortable office chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1688578735427-994ecdea3ea4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBjaGFpcnxlbnwwfHx8fDE3NjU5OTk3MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office chair"
+    },
+    {
+      "id": "category-tables",
+      "description": "A minimalist wooden office table.",
+      "imageUrl": "https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvZmZpY2UlMjB0YWJsZXxlbnwwfHx8fDE3NjYwNjQ0NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office table"
+    },
+    {
+      "id": "category-storage",
+      "description": "A modern office storage cabinet.",
+      "imageUrl": "https://images.unsplash.com/photo-1669003152237-7bd1ac4c13f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvZmZpY2UlMjBzdG9yYWdlfGVufDB8fHx8MTc2NjA2NDQ1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office storage"
+    },
+    {
+      "id": "category-boards",
+      "description": "A whiteboard in a meeting room.",
+      "imageUrl": "https://images.unsplash.com/photo-1677506050775-18ac86b9c2c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3aGl0ZWJvYXJkJTIwbWVldGluZ3xlbnwwfHx8fDE3NjYwNjQ0NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "whiteboard meeting"
+    },
+    {
+      "id": "category-podiums",
+      "description": "A sleek podium for presentations.",
+      "imageUrl": "https://images.unsplash.com/photo-1662919264575-0d9520cfc130?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcmVzZW50YXRpb24lMjBwb2RpdW18ZW58MHx8fHwxNzY2MDY0NDU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "presentation podium"
+    },
+    {
+      "id": "product-chair-1a",
+      "description": "Front view of ErgoFlex Executive Chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1688578735427-994ecdea3ea4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlcmdvbm9taWMlMjBjaGFpcnxlbnwwfHx8fDE3NjU5NjE4Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ergonomic chair"
+    },
+    {
+      "id": "product-chair-1b",
+      "description": "Side view of ErgoFlex Executive Chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1697820538478-a8f993c715e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaGFpciUyMHNpZGV8ZW58MHx8fHwxNzY2MDY0NDU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chair side"
+    },
+    {
+      "id": "product-chair-2a",
+      "description": "TaskMaster Operator Chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1612372606404-0ab33e7187ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvZmZpY2UlMjBjaGFpcnxlbnwwfHx8fDE3NjU5OTk3MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office chair"
+    },
+    {
+      "id": "product-chair-2b",
+      "description": "TaskMaster Operator Chair showing fabric detail.",
+      "imageUrl": "https://images.unsplash.com/photo-1762803841693-9efdc2fbf446?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaGFpciUyMGZhYnJpY3xlbnwwfHx8fDE3NjYwNjQ0NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chair fabric"
+    },
+    {
+      "id": "product-table-1a",
+      "description": "Executive Desk Pro in an office setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1759593218431-6f1585bc14de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxleGVjdXRpdmUlMjBkZXNrfGVufDB8fHx8MTc2NjA0NzIxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "executive desk"
+    },
+    {
+      "id": "product-table-1b",
+      "description": "Top view of Executive Desk Pro.",
+      "imageUrl": "https://images.unsplash.com/photo-1437419764061-2473afe69fc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXNrJTIwdG9wfGVufDB8fHx8MTc2NjA2NDQ1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk top"
+    },
+    {
+      "id": "product-table-2a",
+      "description": "Agile Sit-Stand Desk in standing position.",
+      "imageUrl": "https://images.unsplash.com/photo-1622128090613-bec0e39b7e6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdGFuZGluZyUyMGRlc2t8ZW58MHx8fHwxNzY2MDIzNzQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "standing desk"
+    },
+    {
+      "id": "product-table-2b",
+      "description": "Agile Sit-Stand Desk in sitting position.",
+      "imageUrl": "https://images.unsplash.com/photo-1622579522112-3b69c47d6427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaXR0aW5nJTIwZGVza3xlbnwwfHx8fDE3NjYwNjQ0NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sitting desk"
+    },
+    {
+      "id": "product-storage-1a",
+      "description": "SecureStore Lateral File Cabinet.",
+      "imageUrl": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmaWxlJTIwY2FiaW5ldHxlbnwwfHx8fDE3NjYwNjQ0NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "file cabinet"
+    },
+    {
+      "id": "product-storage-1b",
+      "description": "SecureStore Lateral File Cabinet with drawer open.",
+      "imageUrl": "https://images.unsplash.com/photo-1761964699603-876224da990f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvcGVuJTIwY2FiaW5ldHxlbnwwfHx8fDE3NjYwNjQ0NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "open cabinet"
+    },
+    {
+      "id": "product-storage-2a",
+      "description": "Cube modular shelving unit.",
+      "imageUrl": "https://images.unsplash.com/photo-1636034890787-84c842228065?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb2R1bGFyJTIwc2hlbHZpbmd8ZW58MHx8fHwxNzY2MDY0NDU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modular shelving"
+    },
+    {
+      "id": "product-board-1a",
+      "description": "Glass magnetic whiteboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1728030705969-bbffa5b9ba2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnbGFzcyUyMHdoaXRlYm9hcmR8ZW58MHx8fHwxNzY2MDY0NDU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glass whiteboard"
+    },
+    {
+      "id": "product-podium-1a",
+      "description": "Presenter's Lectern in solid wood.",
+      "imageUrl": "https://images.unsplash.com/photo-1753849985607-310166f77cc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b29kJTIwbGVjdGVybnxlbnwwfHx8fDE3NjYwNjQ0NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wood lectern"
+    }
+  ]
+}
